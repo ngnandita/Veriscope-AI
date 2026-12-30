@@ -1,4 +1,7 @@
 # VERISCOPE AI — Fake News Detection System
+🌐 **Live Website:**(https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)
+
+https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/
 
 VERISCOPE AI is a local full-stack educational news-text classification application. The primary web application uses a React + Vite frontend, a Flask REST API, a TF-IDF text vectorizer with a Passive Aggressive classifier, and SQLite for storing analysis history.
 
