@@ -1,113 +1,156 @@
-# VERISCOPE AI — Fake News Detection System
-🌐 **Live Website:**(https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)
+# 🔍 Veriscope AI – AI-Powered Fake News Detection System
 
-VERISCOPE AI is a local full-stack educational news-text classification application. The primary web application uses a React + Vite frontend, a Flask REST API, a TF-IDF text vectorizer with a Passive Aggressive classifier, and SQLite for storing analysis history.
+\<p align="center">
+&#x20; \<strong>Detect Misinformation. Verify Information. Build Digital Trust.\</strong>
+\</p>
 
-> **Responsible-use notice:** VERISCOPE AI produces a machine-learning prediction from writing patterns in its training data. It does not search the web, verify sources, corroborate claims, or establish factual truth. Its displayed score is an uncalibrated model-strength indicator, not a probability that an article is true or false. Always verify important claims with independent reliable sources.
+\<p align="center">
+&#x20; An intelligent web-based platform that uses Machine Learning and Natural Language Processing (NLP) to analyze news content and identify potentially fake or real news.
+\</p>
 
-## Main application architecture
+\<p align="center">
+&#x20; \<a href="[https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/](https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)">🌐 Live Demo\</a> •
+&#x20; \<a href="[https://github.com/ngnandita/Veriscope-AI](https://github.com/ngnandita/Veriscope-AI)">💻 GitHub Repository\</a>
+\</p>
 
-- `frontend/` — React user interface, dashboard, analysis history, admin-style statistics view.
-- `backend/app.py` — Flask endpoints for health, prediction, history, deletion, and statistics.
-- `backend/database.py` — SQLite schema and persistence functions.
-- `backend/models/fake_news_model.pkl` — trained TF-IDF + Passive Aggressive pipeline used by the Flask API.
-- `backend/train_model.py` — training script for the Flask application's model.
-- `backend/dataset/` — True and Fake CSV training datasets.
-- `docs/` — model/data/security notes and submission review.
+---
 
-The repository also contains a separate experimental pipeline under `src/`, `tests/`, `outputs/`, and `data/`. That experimental pipeline uses a different model artifact and evaluation workflow; it is **not** the model loaded by `backend/app.py`. Its metrics must not be presented as measured performance of the VERISCOPE AI web application's bundled model. See `README_RESEARCH_PIPELINE.md` and `docs/model_card.md`.
+## 📌 About the Project
 
-## Requirements
+**Veriscope AI** is a machine learning-powered fake news detection platform designed to help users identify potentially misleading information in digital news content.
 
-- Python 3.10+ (use a Python version supported by the pinned scikit-learn release)
-- Node.js and npm
-- Windows, macOS, or Linux
-- Recommended: install the same scikit-learn version used to serialize the bundled model (`1.9.1`). If loading gives a scikit-learn version warning or incompatibility, install the matching version or retrain the model locally.
+With the rapid spread of misinformation across social media and online platforms, verifying information has become increasingly important.
 
-## Run the backend
+Veriscope AI analyzes user-submitted news text using a trained Machine Learning model and Natural Language Processing techniques to classify the content as **Real News, Fake News, or Uncertain**.
 
-Open a terminal:
+The platform provides an interactive interface where users can analyze news, view prediction results, and explore analysis history and statistics.
 
-```bash
-cd backend
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-# macOS/Linux:
-# source .venv/bin/activate
-pip install -r requirements.txt
-python app.py
+## ✨ Key Features
+
+- 🤖 **AI-Powered Detection:** Uses a trained Machine Learning classification model.
+- 🧠 **NLP-Based Analysis:** Processes textual content for news classification.
+- ⚡ **Real-Time Prediction:** Analyzes submitted news through a Flask API.
+- 📊 **Confidence Score:** Displays a model-derived prediction score.
+- 📜 **Analysis History:** Keeps track of previous news analyses.
+- 📈 **Analytics Dashboard:** Displays analysis statistics.
+- 🎨 **Modern UI:** Clean, responsive and interactive user interface.
+- ☁️ **Cloud Deployment:** Frontend and backend deployed separately.
+
+## 🛠️ Tech Stack
+
+| Category         | Technologies                              |
+| ---------------- | ----------------------------------------- |
+| Frontend         | React.js, Vite, JavaScript, CSS           |
+| Backend          | Python, Flask                             |
+| Machine Learning | Scikit-learn, PassiveAggressiveClassifier |
+| NLP              | TF-IDF Vectorization                      |
+| Data Processing  | Pandas, NumPy                             |
+| Database         | SQLite                                    |
+| Deployment       | Vercel, Render                            |
+| Version Control  | Git, GitHub                               |
+
+## ⚙️ How It Works
+
+1. **Input:** User enters a news article or text.
+2. **Preprocessing:** The text is processed and transformed into numerical features using TF-IDF.
+3. **Prediction:** The trained Machine Learning model analyzes the extracted features.
+4. **Classification:** The system generates a Real News, Fake News, or Uncertain prediction.
+5. **Result:** The frontend displays the prediction and model-derived score.
+
+## 🏗️ System Architecture
+
+```text
+          USER
+            |
+            v
+     React Frontend
+            |
+            v
+       Flask API
+            |
+            v
+    Text Processing
+            |
+            v
+     TF-IDF Vectorizer
+            |
+            v
+   Trained ML Model
+            |
+            v
+   Prediction Result
+            |
+            v
+    Results Dashboard
 ```
 
-The Flask API runs at `http://127.0.0.1:5000`.
+## 🚀 Live Demo
 
-Useful endpoints:
+**Try Veriscope AI here:**
 
-- `GET /` — API welcome/status
-- `GET /api/health` — health and model-loaded status
-- `POST /api/predict` — classify submitted text
-- `GET /api/history` — retrieve saved analysis records
-- `DELETE /api/history/<id>` — delete one saved record
-- `GET /api/stats` — aggregate counts
+🌐 [https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/](https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)
 
-Prediction request example:
+**Backend API:**
 
-```json
-{ "text": "Paste at least 30 characters of news text here..." }
+[https://veriscope-ai-5e0e.onrender.com/api/health](https://veriscope-ai-5e0e.onrender.com/api/health)
+
+## 📂 Project Structure
+
+```text
+Veriscope-AI/
+│
+├── backend/
+│   ├── app.py
+│   ├── database.py
+│   ├── requirements.txt
+│   ├── models/
+│   │   └── fake_news_model.pkl
+│   └── dataset/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.js
+│
+├── README.md
+└── requirements.txt
 ```
 
-The API validates that input is a string, is at least 30 characters, and does not exceed 50,000 characters.
+## 🎯 Project Objectives
 
-## Run the frontend
+- Help users identify potentially misleading news content.
+- Demonstrate practical applications of Machine Learning and NLP.
+- Build an interactive AI-powered web application.
+- Promote awareness about digital misinformation.
+- Provide an accessible platform for preliminary news-content analysis.
 
-In a second terminal:
+## 🔮 Future Enhancements
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+- Multilingual fake news detection.
+- Integration with trusted news verification sources.
+- Browser extension for instant news analysis.
+- Explainable AI for prediction transparency.
+- Advanced NLP models and improved classification.
+- Social media misinformation monitoring.
 
-Open the local URL printed by Vite (normally `http://localhost:5173`).
+## 👥 Team Members
 
-Optional API URL override: create `frontend/.env.local` with:
+This project was collaboratively developed by:
 
-```env
-VITE_API_URL=http://127.0.0.1:5000
-```
+- **Nandita Gargayan** – Project Development, Machine Learning & Deployment.
+- **Kishan Pandey – Frontend Development, Testing & Project Design**
 
-## Database
+## ⚠️ Disclaimer
 
-The Flask app initializes `backend/fake_news.db` automatically on first run. The database file is intentionally excluded from this source archive because it is a local runtime file. Existing analysis records from the developer's computer are therefore not included in this ZIP. To preserve a populated database for a demonstration, stop Flask and copy `backend/fake_news.db` separately into the same folder on the target machine.
+Veriscope AI is an experimental machine learning-based news classification tool. Its predictions are not definitive proof of whether a news article is true or false. Users should independently verify information through reliable sources.
 
-## Model details
+## ⭐ Support
 
-The deployed Flask model is a scikit-learn `Pipeline` with:
-- `TfidfVectorizer` using English stop words, up to 50,000 features, unigram/bigram features, and sublinear term frequency.
-- `PassiveAggressiveClassifier` with `max_iter=1000` and `random_state=42`.
-- Label mapping in the backend training code: `0 = Fake News`, `1 = Real News`.
+If you find this project interesting, consider giving this repository a ⭐ on GitHub!
 
-The API maps the classifier decision magnitude through a sigmoid-like transformation for a visual strength score. This score is not calibrated and must not be interpreted as a statistical probability.
+---
 
-## Current limitations
-
-- The application does not perform live fact-checking or external-source verification.
-- The training script reports a random stratified holdout result, but the deployed backend model has no saved, independently reproduced evaluation report in this archive.
-- The dataset has source/topic differences between the two classes; this can lead to source/style learning rather than general misinformation understanding.
-- The “Admin Dashboard” is an analytics view and is not protected by administrator authentication.
-- CORS is permissive for local development; production deployment needs restricted origins, authentication, HTTPS, and secure configuration.
-- The bundled SQLite database is not included; it is created automatically when the backend starts.
-
-## Suggested academic demonstration
-
-1. Start the Flask backend.
-2. Start the React frontend.
-3. Open Dashboard and submit a text sample of at least 30 characters.
-4. Explain the returned class and the limitation of the uncalibrated score.
-5. Open Analysis History and demonstrate persistent records and deletion.
-6. Open Admin Dashboard and demonstrate total, real, fake, and distribution statistics.
-7. Explain the system architecture, TF-IDF features, classifier, database table, API endpoints, and limitations.
-
-## License
-
-See `LICENSE` for the repository's license information.
+\<p align="center">
+&#x20; \<strong>Built with ❤️ using Machine Learning, NLP and Web Technologies.\</strong>
+\</p>
