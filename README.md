@@ -1,19 +1,11 @@
 # 🔍 Veriscope AI – AI-Powered Fake News Detection System
+                        **Detect Misinformation. Verify Information. Build Digital Trust.**
+                          An intelligent web-based platform that uses Machine Learning and Natural Language Processing (NLP) to analyze news content and identify potentially fake or real news.
 
-\<p align="center">
-&#x20; \<strong>Detect Misinformation. Verify Information. Build Digital Trust.\</strong>
-\</p>
+🌐 Live Demo: "[https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/](https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)"
+💻 GitHub Repository: "[https://github.com/ngnandita/Veriscope-AI](https://github.com/ngnandita/Veriscope-AI)"
 
-\<p align="center">
-&#x20; An intelligent web-based platform that uses Machine Learning and Natural Language Processing (NLP) to analyze news content and identify potentially fake or real news.
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/](https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)">🌐 Live Demo\</a> •
-&#x20; \<a href="[https://github.com/ngnandita/Veriscope-AI](https://github.com/ngnandita/Veriscope-AI)">💻 GitHub Repository\</a>
-\</p>
-
----
 
 ## 📌 About the Project
 
@@ -139,7 +131,7 @@ Veriscope-AI/
 This project was collaboratively developed by:
 
 - **Nandita Gargayan** – Project Development, Machine Learning & Deployment.
-- **Kishan Pandey – Frontend Development, Testing & Project Design**
+- **Kishan Pandey** – Frontend Development, Testing & Project Design
 
 ## ⚠️ Disclaimer
 
