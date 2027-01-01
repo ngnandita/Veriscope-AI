@@ -141,8 +141,3 @@ Veriscope AI is an experimental machine learning-based news classification tool.
 
 If you find this project interesting, consider giving this repository a ⭐ on GitHub!
 
----
-
-\<p align="center">
-&#x20; \<strong>Built with ❤️ using Machine Learning, NLP and Web Technologies.\</strong>
-\</p>
