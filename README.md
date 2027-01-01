@@ -1,8 +1,8 @@
 # 🔍 Veriscope AI – AI-Powered Fake News Detection System
-                        **Detect Misinformation. Verify Information. Build Digital Trust.**
-                          An intelligent web-based platform that uses Machine Learning and Natural Language Processing (NLP) to analyze news content and identify potentially fake or real news.
+                        
 
 🌐 Live Demo: "[https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/](https://veriscope-bbzx76ccp-gargayannandita356-gmailcoms-projects.vercel.app/)"
+
 💻 GitHub Repository: "[https://github.com/ngnandita/Veriscope-AI](https://github.com/ngnandita/Veriscope-AI)"
 
 
